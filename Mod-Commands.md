@@ -29,5 +29,8 @@ Lets begin!
     crash
 > 404! No information found.
 
+    moveall (channel)
+> Moves all people in another channel + you :D
+
     giveaway (time in minutes) (giveaway-name // what to give away)
 > Creates a giveaway. Only works if the bot is always online.
