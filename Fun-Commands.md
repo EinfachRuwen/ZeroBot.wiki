@@ -18,3 +18,13 @@ Lets begin!
     howgay
 
 > Show's you how gay 🏳️‍🌈 u are rn.
+
+    define (word)
+> Defines a word! Just kiddin'
+
+    google (what to google)
+> It just generates the URL for a Google-Search.
+
+    question (question)
+> A or B?
+
