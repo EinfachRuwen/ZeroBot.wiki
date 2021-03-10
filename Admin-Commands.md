@@ -11,6 +11,10 @@ Lets begin!
 
 > Send's a message with the bot's name.
 
+    spam (text)
+
+> Spam's some messages for ya :D
+
     presence (type) (value)
 
 > Changes the rich presence of the bot (watching, playing ...)
