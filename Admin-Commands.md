@@ -26,3 +26,7 @@ What is what?
  - 2 - listening
 
 > value = just text :D in " 
+
+    pr
+
+> Reloads the Rich-Presence
