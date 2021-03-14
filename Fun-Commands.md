@@ -28,3 +28,6 @@ Lets begin!
     question (question)
 > A or B?
 
+    rps (Rock, Paper or Scissors)
+
+> Plays Rock Paper Scissors with ya :D
