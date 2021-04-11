@@ -2,6 +2,7 @@
 
 > The mod commands are the commands that are most used by the moderators, here is for 
 > example _clear, up to _crash.
+> (member) means the User ID (for example: byZero#4840 or Wumpus#0001).
 
 *Arguments in () must be replaced. Arguments in [] do not necessarily have to be replaced*
 
