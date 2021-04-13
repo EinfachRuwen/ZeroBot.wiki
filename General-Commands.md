@@ -31,3 +31,6 @@ Lets begin!
 
     developer
 > Show you some information about my father // my developer
+
+    short (url)
+> Makes an URL shorter
