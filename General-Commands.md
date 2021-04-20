@@ -34,3 +34,6 @@ Lets begin!
 
     short (url)
 > Makes an URL shorter
+
+    warns (member)
+> Shows you all warn's that someone got.
