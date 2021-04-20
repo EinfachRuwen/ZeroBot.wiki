@@ -35,3 +35,6 @@ Lets begin!
 
     giveaway (time in minutes) (giveaway-name // what to give away)
 > Creates a giveaway. Only works if the bot is always online.
+
+    warn (member)
+> Warn's someone.
