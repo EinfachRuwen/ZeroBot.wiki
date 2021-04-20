@@ -37,3 +37,9 @@ Lets begin!
 
     warns (member)
 > Shows you all warn's that someone got.
+
+    changelog
+> Shows you all changes.
+
+    botinfo
+> Shows you some bot information
