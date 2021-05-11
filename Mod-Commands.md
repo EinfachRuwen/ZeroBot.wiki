@@ -33,8 +33,11 @@ Lets begin!
     moveall (channel)
 > Moves all people in another channel + you :D
 
-    giveaway (time in minutes) (giveaway-name // what to give away)
+    giveaway (time in minutes) (possible winners) (giveaway-name // what to give away)
 > Creates a giveaway. Only works if the bot is always online.
+
+    cgiveaway (time in minutes) (possible winners) (channelid) (giveaway-name // what to give away)
+> Creates a giveaway in a specific channel. Only works if the bot is always online.
 
     warn (member)
 > Warn's someone.
