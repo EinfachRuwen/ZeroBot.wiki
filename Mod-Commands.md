@@ -24,13 +24,13 @@ Lets begin!
     ban (member)
 > Bans someone from the server, even if they are no longer on the server.
 
-    unban (member) 
+    unban (member (example: byZero#0001)) 
 > Unban's someone.
 
     crash
 > 404! No information found.
 
-    moveall (channel)
+    moveall (channel) (channel-b)
 > Moves all people in another channel + you :D
 
     giveaway (time in minutes) (possible winners) (giveaway-name // what to give away)
