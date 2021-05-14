@@ -34,7 +34,7 @@ Lets begin!
 > Moves all people in another channel + you :D
 
     giveaway (time in minutes) (possible winners) (giveaway-name // what to give away)
-> Creates a giveaway. Only works if the bot is always online.
+> Creates a giveaway. Only works if the bot is always online. Make sure that you created a "Giveaways"-Role and gave the role to your self.
 
     cgiveaway (time in minutes) (possible winners) (channelid) (giveaway-name // what to give away)
-> Creates a giveaway in a specific channel. Only works if the bot is always online.
+> Creates a giveaway in a specific channel. Only works if the bot is always online. Make sure that you created a "Giveaways"-Role and gave the role to your self.
