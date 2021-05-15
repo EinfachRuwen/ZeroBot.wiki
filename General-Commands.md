@@ -20,6 +20,9 @@ Lets begin!
 
 > Shows you the bot's [ping](https://de.wikipedia.org/wiki/Ping_%28Daten%C3%BCbertragung%29) (latency) 
 
+    invite
+> Show's the invite link!
+
     avatar (member)
 > Sends you a member's avatar URL in a private message!
 
@@ -33,7 +36,7 @@ Lets begin!
 > Show you some information about my father // my developer
 
     short (url)
-> Makes an URL shorter
+> Makes an URL shorter with zerobot.ml
 
     changelog
 > Shows you all changes.
